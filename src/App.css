@@ -1,0 +1,270 @@
+.app-shell {
+  min-height: 100dvh;
+  padding: 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  background:
+    radial-gradient(circle at top, #143226 0%, transparent 42%),
+    var(--bg);
+}
+
+.topbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+}
+
+.eyebrow {
+  margin: 0;
+  color: var(--gold);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  font-size: 0.75rem;
+}
+
+h1 {
+  margin: 0;
+  font-size: 1.5rem;
+}
+
+.new-hand,
+.toggle-btn,
+.chip-btn,
+.preset-btn,
+.money-field,
+.slot,
+.playing-card {
+  border: 1px solid var(--line);
+  background: var(--bg-elev);
+  border-radius: 12px;
+  cursor: pointer;
+}
+
+.new-hand {
+  padding: 0 18px;
+  background: #1b3b2d;
+  border-color: var(--gold);
+  color: var(--gold);
+  font-weight: 700;
+}
+
+.banner {
+  border-radius: 16px;
+  padding: 14px 16px;
+  background: #12261d;
+  border: 1px solid var(--line);
+}
+
+.banner-fold { border-color: var(--fold); }
+.banner-call { border-color: var(--call); }
+.banner-raise { border-color: var(--raise); }
+
+.banner-action {
+  font-size: clamp(2rem, 6vw, 3.4rem);
+  font-weight: 800;
+  letter-spacing: 0.04em;
+}
+
+.banner-fold .banner-action { color: #ff8b8b; }
+.banner-call .banner-action { color: #8ee0bf; }
+.banner-raise .banner-action { color: var(--gold); }
+
+.banner-raise {
+  font-size: 0.55em;
+}
+
+.banner-metrics {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 8px;
+  margin-top: 8px;
+}
+
+.banner-metrics span {
+  display: block;
+  color: var(--muted);
+  font-size: 0.75rem;
+}
+
+.banner-metrics strong {
+  font-size: 1.15rem;
+}
+
+.banner-rationale {
+  margin: 10px 0 0;
+  color: var(--muted);
+}
+
+.slots {
+  display: grid;
+  grid-template-columns: repeat(7, minmax(0, 1fr));
+  gap: 8px;
+}
+
+.slot {
+  min-height: 72px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 4px;
+}
+
+.slot-hole {
+  background: #173226;
+}
+
+.slot-title {
+  color: var(--muted);
+  font-size: 0.72rem;
+}
+
+.slot-card {
+  font-size: 1.2rem;
+  font-weight: 700;
+}
+
+.table-layout {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 12px;
+  align-items: start;
+}
+
+.card-grid {
+  display: grid;
+  grid-template-columns: repeat(13, minmax(44px, 1fr));
+  gap: 6px;
+  width: 100%;
+  overflow-x: auto;
+}
+
+.playing-card {
+  min-width: 44px;
+  min-height: 52px;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background: #f4efe4;
+  color: #1a1a1a;
+  font-weight: 800;
+  line-height: 1.05;
+  padding: 0;
+}
+
+.playing-card.suit-h { color: var(--heart); }
+.playing-card.suit-d { color: var(--diamond); }
+.playing-card.suit-s { color: #1c2420; }
+.playing-card.suit-c { color: #1f6b45; }
+
+.playing-card.is-locked,
+.playing-card:disabled {
+  opacity: 0.28;
+  cursor: not-allowed;
+}
+
+.bet-panel {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  background: var(--felt);
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  padding: 12px;
+}
+
+.field-row,
+.chip-row,
+.preset-row,
+.meta-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.money-field {
+  flex: 1 1 120px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  padding: 8px 10px;
+}
+
+.money-field.is-active {
+  border-color: var(--gold);
+  box-shadow: inset 0 0 0 1px var(--gold);
+}
+
+.money-field span {
+  color: var(--muted);
+  font-size: 0.75rem;
+}
+
+.money-field strong {
+  font-size: 1.4rem;
+}
+
+.chip-btn,
+.preset-btn,
+.toggle-btn {
+  padding: 0 12px;
+}
+
+.preset-clear {
+  border-color: #6a3a3a;
+}
+
+.badge {
+  min-height: var(--touch);
+  display: flex;
+  align-items: center;
+  padding: 0 12px;
+  border-radius: 999px;
+  background: #173226;
+  color: var(--gold);
+  border: 1px solid var(--line);
+}
+
+@media (min-width: 1200px) {
+  .table-layout {
+    grid-template-columns: 1.5fr 1fr;
+  }
+}
+
+@media (max-width: 900px) {
+  .banner-metrics {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 700px) {
+  .slots {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+}
+
+@media (orientation: landscape) and (max-height: 820px) {
+  .app-shell {
+    padding: 8px;
+    gap: 8px;
+  }
+
+  .banner {
+    padding: 10px 12px;
+  }
+
+  .banner-action {
+    font-size: clamp(1.6rem, 4.5vw, 2.4rem);
+  }
+
+  .slot {
+    min-height: 56px;
+  }
+
+  .playing-card {
+    min-height: 44px;
+  }
+}

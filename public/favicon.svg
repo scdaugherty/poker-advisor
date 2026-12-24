@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Poker Advisor">
+  <rect width="64" height="64" rx="14" fill="#0b1c16"/>
+  <circle cx="32" cy="32" r="22" fill="#103024" stroke="#d4af5a" stroke-width="2"/>
+  <path fill="#f4ecd6" d="M32 14c7.5 9 15 13.2 15 21.2A9.2 9.2 0 0 1 32 43.6 9.2 9.2 0 0 1 17 35.2C17 27.2 24.5 23 32 14z"/>
+  <path fill="#f4ecd6" d="M29.2 42.5h5.6l2.4 9.2H26.8z"/>
+  <rect x="24" y="50.2" width="16" height="3.2" rx="1.2" fill="#f4ecd6"/>
+</svg>
