@@ -4,6 +4,8 @@ Silent, tap-first Texas Hold'em No-Limit bet advisor Progressive Web App. Built 
 
 The app estimates heads-up equity with Monte Carlo simulation (`phe` hand evaluator), then recommends **Fold**, **Call/Check**, or **Raise/Bet** with pot odds, confidence, and a one-line rationale.
 
+Live app: [https://scdaugherty.github.io/poker-advisor/](https://scdaugherty.github.io/poker-advisor/)
+
 ## Local development
 
 ```bash
@@ -33,12 +35,13 @@ npm run preview
 
 ## Add to a tablet / iOS Home Screen
 
-1. Serve the production build over HTTPS (or `localhost` during development). iOS Add to Home Screen requires a secure context for the full PWA install path.
-2. Open the app in Safari on iPad or iPhone.
-3. Tap the Share button, then **Add to Home Screen**.
-4. Launch **Poker Advisor** from the Home Screen. After the first load, the service worker caches the app so it can run offline.
+1. On the tablet, open [https://scdaugherty.github.io/poker-advisor/](https://scdaugherty.github.io/poker-advisor/) in Safari (iPad / iPhone) or the tablet browser. GitHub Pages serves the app over HTTPS, which iOS requires for Add to Home Screen.
+2. Tap the Share button, then **Add to Home Screen**.
+3. Launch **Poker Advisor** from the Home Screen. After the first load, the service worker caches the app so it can run offline.
 
-On Android / Fire tablets, use the browser menu **Install app** or **Add to Home screen**.
+On Android / Fire tablets, open the same URL and use the browser menu **Install app** or **Add to Home screen**.
+
+Pushes to `main` rebuild and redeploy the live site through GitHub Actions.
 
 ## Architecture
 
