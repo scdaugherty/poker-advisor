@@ -1,0 +1,45 @@
+:root {
+  color-scheme: dark;
+  --bg: #08110e;
+  --bg-elev: #102019;
+  --felt: #0d241b;
+  --line: #244437;
+  --text: #eef6f0;
+  --muted: #9bb3a6;
+  --gold: #d4af5a;
+  --fold: #c94b4b;
+  --call: #3d8f6e;
+  --raise: #d4af5a;
+  --heart: #e15b64;
+  --diamond: #e08a3c;
+  --spade: #d7e4dc;
+  --club: #7dcea0;
+  --touch: 44px;
+  font-family: "Segoe UI", "Helvetica Neue", sans-serif;
+  background: var(--bg);
+  color: var(--text);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  margin: 0;
+  min-height: 100%;
+  background: var(--bg);
+}
+
+button {
+  font: inherit;
+  color: inherit;
+  min-height: var(--touch);
+  min-width: var(--touch);
+  touch-action: manipulation;
+}
+
+#root {
+  min-height: 100dvh;
+}
